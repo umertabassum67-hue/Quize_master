@@ -1,0 +1,373 @@
+=
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QuizMaster | Test Your Knowledge</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Quiz<span>Master.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#leaderboard">Leaderboard</a></li>
+            </ul>
+
+            <a href="#categories" class="nav-btn">Start Quiz</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <span class="hero-tag">WELCOME TO QUIZMASTER</span>
+
+                <h1>Challenge Your Mind.<br>
+                    <span>Prove Your Knowledge.</span>
+                </h1>
+
+                <p>
+                    Think you know it all? Take exciting quizzes,
+                    challenge your friends and become the ultimate champion.
+                </p>
+
+                <a href="#categories" class="main-btn">Explore Quizzes <span>→</span></a>
+
+                <div class="hero-info">
+                    <div>
+                        <h3>09+</h3>
+                        <p>Categories</p>
+                    </div>
+
+                    <div>
+                        <h3>20</h3>
+                        <p>Questions</p>
+                    </div>
+
+                    <div>
+                        <h3>03</h3>
+                        <p>Difficulty Levels</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <div class="trophy">🏆</div>
+                <h2>Ready to Win?</h2>
+                <p>Your next challenge is waiting for you.</p>
+
+                <div class="score-box">
+                    <span>YOUR GOAL</span>
+                    <h3>100% Score</h3>
+                </div>
+
+                <div class="floating-icon icon-one">⚡</div>
+                <div class="floating-icon icon-two">🎯</div>
+            </div>
+
+        </section>
+
+        <section class="categories-section" id="categories">
+
+            <div class="section-heading">
+                <span>EXPLORE & PLAY</span>
+                <h2>Choose Your <span>Challenge</span></h2>
+                <p>Select your favourite category and test your knowledge.</p>
+            </div>
+
+            <div class="category-grid">
+
+                <div class="category-card">
+                    <div class="category-icon">💻</div>
+                    <h3>Technology</h3>
+                    <p>Test your knowledge of computers, coding and technology.</p>
+                    <a href="#">Play Quiz <span>→</span></a>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🌍</div>
+                    <h3>General Knowledge</h3>
+                    <p>Explore interesting facts about our amazing world.</p>
+                    <a href="#">Play Quiz <span>→</span></a>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🎬</div>
+                    <h3>Movies & Entertainment</h3>
+                    <p>How well do you know movies, shows and celebrities?</p>
+                    <a href="#">Play Quiz <span>→</span></a>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">⚽</div>
+                    <h3>Sports</h3>
+                    <p>Challenge yourself with exciting sports questions.</p>
+                    <a href="#">Play Quiz <span>→</span></a>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🔬</div>
+                    <h3>Science</h3>
+                    <p>Discover how much you know about science and nature.</p>
+                    <a href="#">Play Quiz <span>→</span></a>
+                </div>
+
+                <div class="category-card" data-category="History">
+                    <div class="category-icon">🏛️</div>
+                    <h3>History</h3>
+                    <p>Explore ancient civilizations, historical events and famous leaders.</p>
+                    <a href="#quiz-setup" class="play-quiz" data-category="History">Play Quiz →</a>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🌍</div>
+                    <h3>Geography</h3>
+                    <p>Explore countries, capitals, oceans and amazing places around the world.</p>
+                    <a href="#">Play Quiz <span>→</span></a>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🎮</div>
+                    <h3>Gaming</h3>
+                    <p>Are you a real gaming expert? Prove it here.</p>
+                    <a href="#">Play Quiz <span>→</span></a>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🍕</div>
+                    <h3>Food & Cooking</h3>
+                    <p>Explore delicious food facts from around the world.</p>
+                    <a href="#">Play Quiz <span>→</span></a>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">✈️</div>
+                    <h3>Travel & Places</h3>
+                    <p>Discover famous countries, cities and landmarks.</p>
+                    <a href="#">Play Quiz <span>→</span></a>
+                </div>
+
+                <div class="category-card mixed-card">
+                    <div class="category-icon">🔥</div>
+                    <h3>Mixed Challenge</h3>
+                    <p>Mix all categories and take the ultimate quiz challenge.</p>
+                    <a href="#">Play Quiz <span>→</span></a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <span>ABOUT QUIZMASTER</span>
+            <h2>Learn, Play & <span>Compete.</span></h2>
+            <p>
+                QuizMaster is a fun quiz platform where you can test your
+                knowledge across different categories and difficulty levels.
+                Challenge yourself, improve your skills and enjoy learning.
+            </p>
+        </section>
+        <section class="leaderboard-section" id="leaderboard">
+
+    <div class="section-heading">
+        <span>TOP PLAYERS</span>
+        <h2>QuizMaster <span>Leaderboard</span></h2>
+        <p>See who scored the highest points.</p>
+    </div>
+
+    <div class="leaderboard-container">
+        <table class="leaderboard-table">
+            <thead>
+                <tr>
+                    <th>Rank</th>
+                    <th>Player</th>
+                    <th>Category</th>
+                    <th>Difficulty</th>
+                    <th>Score</th>
+                    <th>Percentage</th>
+                </tr>
+            </thead>
+
+            <tbody id="leaderboardBody">
+                <tr>
+                    <td colspan="6">No scores yet. Play a quiz!</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</section>
+
+        <section class="setup-section" id="quizSetup">
+
+            <div class="section-heading">
+                <span>GET READY</span>
+                <h2>Set Up Your <span>Quiz</span></h2>
+                <p>Choose your difficulty and prepare for the challenge.</p>
+            </div>
+
+            <div class="setup-card">
+
+                <h3>Selected Category</h3>
+                <div class="selected-category" id="selectedCategory">
+                    Choose a category above
+                </div>
+
+                <h3>Select Difficulty</h3>
+
+                <div class="difficulty-options">
+                    <button class="difficulty-btn active" data-level="Easy">Easy</button>
+                    <button class="difficulty-btn" data-level="Medium">Medium</button>
+                    <button class="difficulty-btn" data-level="Hard">Hard</button>
+                </div>
+
+                <div class="player-name-box">
+                    <label for="playerName">Enter Player Name</label>
+                    <input
+                        type="text"
+                        id="playerName"
+                        placeholder="Enter your name..."
+                        maxlength="20"
+                    >
+                    <p id="nameError"></p>
+                </div>
+
+                <div class="question-info">
+                    <div>
+                        <h2>20</h2>
+                        <p>Questions</p>
+                    </div>
+
+                    <div>
+                        <h2>20s</h2>
+                        <p>Per Question</p>
+                    </div>
+
+                    <div>
+                        <h2>10</h2>
+                        <p>Points</p>
+                    </div>
+                </div>
+
+                <button class="start-quiz-btn" id="startQuizBtn">
+                    Start Quiz →
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="quiz-section" id="quizSection">
+
+            <div class="quiz-container" id="quizContainer">
+
+                <div class="quiz-top">
+                    <div>
+                        <span class="quiz-label">CURRENT QUIZ</span>
+                        <h2 id="quizCategory">Technology</h2>
+                    </div>
+
+                    <div class="timer-box">
+                        <span>TIME LEFT</span>
+                        <h2 id="timer">20s</h2>
+                    </div>
+                </div>
+
+                <div class="progress-details">
+                    <span id="questionNumber">Question 1 of 20</span>
+                    <span id="score">Score: 0</span>
+                </div>
+
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+
+                <div class="question-box">
+                    <h2 id="questionText">Question will appear here</h2>
+                </div>
+
+                <div class="answer-options" id="answerOptions"></div>
+
+                <div class="quiz-bottom">
+                    <p id="answerMessage">Select your answer</p>
+                    <button id="nextBtn" disabled>Next Question →</button>
+                </div>
+
+            </div>
+
+          <div class="result-container" id="resultContainer">
+
+    <div class="result-icon">🏆</div>
+
+    <span class="quiz-label">QUIZ COMPLETED</span>
+
+    <h2 id="resultTitle">Great Job!</h2>
+
+    <p id="resultPlayerName">Player Name</p>
+
+    <p id="resultCategory">Technology Quiz - Easy</p>
+
+    <div class="result-score">
+        <h1 id="finalScore">0 / 200</h1>
+        <p>YOUR SCORE</p>
+    </div>
+
+    <div class="result-details">
+
+        <div>
+            <h3 id="correctAnswers">0</h3>
+            <p>Correct</p>
+        </div>
+
+        <div>
+            <h3 id="wrongAnswers">0</h3>
+            <p>Incorrect</p>
+        </div>
+
+        <div>
+            <h3 id="percentage">0%</h3>
+            <p>Percentage</p>
+        </div>
+
+    </div>
+
+    <p id="performanceMessage">
+        Keep practicing and improve your score!
+    </p>
+
+    <button id="restartBtn">Play Again</button>
+
+    <a href="#leaderboard" class="result-leaderboard-btn">
+        View Leaderboard
+    </a>
+
+</div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <h2>Quiz<span>Master.</span></h2>
+        <p>Challenge your mind. Become a champion.</p>
+        <p class="copyright">© 2026 QuizMaster. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
